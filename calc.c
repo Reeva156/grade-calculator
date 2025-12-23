@@ -37,6 +37,14 @@ int main(){
                 printf("Your grade is:%c ",ter);
                 printf(" Sorry you failed!");
                 break;
+
+                if(ter>='A' && ter<='E')
+                {
+                        printf("You are eligible for the next level.");
+                }else{
+                        printf("Please try again next time.");
+                }
+
         }
         
 }
